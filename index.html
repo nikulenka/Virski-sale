@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Продажа базы отдыха «Скандинавская деревня» — Жлобинский район, Гомельская область</title>
+<meta name="description" content="Действующая база отдыха в скандинавском стиле на берегу лесного озера: 2 га, 5 домов и 3 глэмпинг-шатра, собственный пляж, лицензированное кафе. Продажа профильному инвестору, цена по запросу.">
+<meta property="og:title" content="База отдыха «Скандинавская деревня» — инвестиционное предложение">
+<meta property="og:description" content="Первая в Беларуси база отдыха в скандинавском стиле. 2 га на берегу лесного озера, действующий бизнес с управляющей компанией. Цена по запросу.">
+<meta property="og:type" content="website">
+<!-- TODO после публикации: заменить на абсолютный URL страницы на GitHub Pages -->
+<!-- <meta property="og:image" content="https://USERNAME.github.io/REPO/media/web/hero.jpg"> -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Prata&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F4EF;
+  --paper-2:#EFEBE2;
+  --ink:#20261F;
+  --ink-soft:#4C564C;
+  --pine:#22483A;
+  --pine-deep:#152B23;
+  --sand:#C9B693;
+  --sand-soft:#E0D5BC;
+  --line:#DDD7C8;
+  --white:#FFFFFF;
+  --radius:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Manrope',system-ui,-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.65;
+  font-size:16.5px;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.container{max-width:1160px;margin:0 auto;padding-inline:clamp(20px,5vw,48px)}
+section{padding-block:clamp(72px,9vw,120px)}
+h1,h2,h3,.serif{font-family:'Prata',serif;font-weight:400;line-height:1.25}
+h2{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:.6em;letter-spacing:.01em}
+.overline{
+  display:flex;align-items:center;gap:14px;
+  font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--pine);margin-bottom:22px;
+}
+.overline::before{content:"";width:36px;height:1px;background:var(--sand);flex:none}
+.dark .overline{color:var(--sand)}
+.lead{font-size:clamp(1.02rem,1.6vw,1.16rem);color:var(--ink-soft);max-width:56ch}
+.dark{background:var(--pine-deep);color:#EDEAE0}
+.dark .lead{color:#C5CDBF}
+
+/* ---------- Кнопки ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:15px 30px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1.5px solid transparent;cursor:pointer;
+  transition:transform .25s ease, box-shadow .25s ease, background .25s ease, color .25s ease;
+}
+.btn svg{flex:none}
+.btn-primary{background:var(--pine);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(21,43,35,.28)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-light{background:var(--paper);color:var(--pine-deep)}
+.btn-light:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.3)}
+.btn-outline-dark{border-color:rgba(237,234,224,.4);color:#EDEAE0}
+.btn-outline-dark:hover{background:rgba(237,234,224,.1)}
+
+/* ---------- Шапка ---------- */
+header{
+  position:fixed;inset-inline:0;top:0;z-index:60;
+  transition:background .35s ease, box-shadow .35s ease;
+}
+header .container{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-block:16px}
+.wordmark{line-height:1.15}
+.wordmark .name{font-family:'Prata',serif;font-size:1.06rem;letter-spacing:.04em;color:#fff;transition:color .35s}
+.wordmark .sub{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.72);transition:color .35s}
+.head-actions{display:flex;align-items:center;gap:22px}
+.head-phone{font-weight:600;font-size:.95rem;color:#fff;transition:color .35s;white-space:nowrap}
+.head-phone:hover{opacity:.8}
+.head-cta{padding:11px 22px;font-size:.86rem}
+header.scrolled{background:rgba(246,244,239,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+header.scrolled .wordmark .name{color:var(--ink)}
+header.scrolled .wordmark .sub{color:var(--ink-soft)}
+header.scrolled .head-phone{color:var(--ink)}
+@media(max-width:640px){
+  .head-phone{display:none}
+  .wordmark .name{font-size:.92rem}
+  .wordmark .sub{font-size:.6rem}
+  .head-cta{padding:9px 16px;font-size:.78rem}
+  header .container{gap:10px}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;
+  color:#fff;padding:0;
+  background:linear-gradient(180deg,rgba(16,26,21,.42) 0%,rgba(16,26,21,.18) 40%,rgba(13,22,18,.78) 100%),
+             url("media/web/hero.jpg") center/cover no-repeat;
+}
+.hero-inner{padding-top:140px;padding-bottom:34px}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--sand-soft);margin-bottom:26px;
+}
+.hero .kicker::before{content:"";width:34px;height:1px;background:var(--sand)}
+.hero h1{font-size:clamp(2rem,5.4vw,3.7rem);max-width:17ch;margin-bottom:22px;text-wrap:balance}
+.hero p{font-size:clamp(1rem,1.7vw,1.2rem);max-width:52ch;color:rgba(255,255,255,.88);margin-bottom:34px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:clamp(44px,7vh,80px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:8px 28px;
+  border-top:1px solid rgba(255,255,255,.28);padding-top:26px;
+}
+.hero-stats .stat b{display:block;font-family:'Prata',serif;font-weight:400;font-size:clamp(1.25rem,2.4vw,1.8rem);margin-bottom:2px}
+.hero-stats .stat span{font-size:.82rem;color:rgba(255,255,255,.75);letter-spacing:.02em}
+@media(max-width:720px){.hero-stats{grid-template-columns:repeat(2,1fr);gap:20px}}
+
+/* ---------- Видео ---------- */
+.video-wrap{max-width:920px;margin:44px auto 0}
+.video-frame{
+  position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9;
+  background:#000;box-shadow:0 30px 70px rgba(0,0,0,.45);
+}
+.video-frame img{width:100%;height:100%;object-fit:cover;opacity:.92}
+.video-frame video{width:100%;height:100%;display:block}
+.play-btn{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,rgba(10,18,14,.05),rgba(10,18,14,.45));
+  border:none;cursor:pointer;width:100%;
+}
+.play-btn .circle{
+  width:88px;height:88px;border-radius:50%;background:rgba(246,244,239,.95);
+  display:flex;align-items:center;justify-content:center;
+  transition:transform .3s ease;box-shadow:0 10px 40px rgba(0,0,0,.35);
+}
+.play-btn:hover .circle{transform:scale(1.08)}
+.play-btn svg{margin-left:5px}
+.video-caption{text-align:center;font-size:.9rem;color:#A8B3A2;margin-top:18px}
+
+/* ---------- Карточки-сетки ---------- */
+.cards-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.cards-4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px}
+@media(max-width:920px){.cards-3,.cards-4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.cards-3,.cards-4{grid-template-columns:1fr}}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px 28px;transition:transform .3s ease, box-shadow .3s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(32,38,31,.08)}
+.card h3{font-size:1.18rem;margin:16px 0 10px}
+.card p{font-size:.95rem;color:var(--ink-soft)}
+.card .num{font-family:'Prata',serif;font-size:1rem;color:var(--sand);letter-spacing:.08em}
+.icon-badge{
+  width:52px;height:52px;border-radius:14px;background:var(--paper-2);
+  display:flex;align-items:center;justify-content:center;color:var(--pine);
+}
+
+/* ---------- Локация ---------- */
+.loc-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:start;margin-top:14px}
+@media(max-width:880px){.loc-grid{grid-template-columns:1fr}}
+.loc-grid .lead{margin-bottom:18px}
+.loc-text p{color:var(--ink-soft);margin-bottom:16px}
+.loc-text p b{color:var(--ink)}
+.dist-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(max-width:420px){.dist-cards{grid-template-columns:1fr}}
+.dist{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px 18px}
+.dist b{font-family:'Prata',serif;font-weight:400;font-size:1.5rem;display:block}
+.dist .city{font-weight:700;font-size:.95rem;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.dist .city::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sand);flex:none}
+.dist span{font-size:.84rem;color:var(--ink-soft)}
+.m5-note{
+  margin-top:16px;padding:16px 20px;border-left:3px solid var(--sand);
+  background:var(--paper-2);border-radius:0 12px 12px 0;font-size:.92rem;color:var(--ink-soft);
+}
+
+/* ---------- Активы ---------- */
+.fund{
+  background:var(--pine);color:#EDEAE0;border-radius:var(--radius);
+  padding:clamp(28px,4vw,44px);margin-top:44px;
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);
+}
+@media(max-width:820px){.fund{grid-template-columns:1fr}}
+.fund h3{font-size:clamp(1.3rem,2.2vw,1.7rem);margin-bottom:14px;color:#fff}
+.fund p{color:#C5CDBF;font-size:.96rem}
+.fund ul{list-style:none;display:grid;gap:12px}
+.fund li{
+  display:flex;gap:12px;align-items:baseline;font-size:.98rem;
+  padding-bottom:12px;border-bottom:1px solid rgba(237,234,224,.15);
+}
+.fund li:last-child{border-bottom:none;padding-bottom:0}
+.fund li::before{content:"—";color:var(--sand);flex:none}
+.infra{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
+@media(max-width:920px){.infra{grid-template-columns:repeat(2,1fr)}}
+.infra .item{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  padding:20px;display:flex;flex-direction:column;gap:12px;
+  font-size:.9rem;font-weight:600;line-height:1.4;
+}
+.infra .item small{font-weight:500;color:var(--ink-soft);font-size:.82rem}
+.infra .icon-badge{width:44px;height:44px;border-radius:12px}
+
+/* ---------- Галерея ---------- */
+.gallery-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px;
+}
+@media(max-width:880px){.gallery-grid{grid-template-columns:repeat(2,1fr);gap:10px}}
+.gallery-grid a{
+  position:relative;border-radius:12px;overflow:hidden;aspect-ratio:4/3;
+  background:var(--paper-2);
+}
+.gallery-grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gallery-grid a:hover img{transform:scale(1.05)}
+.gallery-grid a::after{
+  content:"";position:absolute;inset:0;background:rgba(21,43,35,0);transition:background .3s;
+}
+.gallery-grid a:hover::after{background:rgba(21,43,35,.14)}
+
+/* Лайтбокс */
+.lightbox{
+  position:fixed;inset:0;z-index:100;background:rgba(13,19,15,.95);
+  display:none;align-items:center;justify-content:center;flex-direction:column;
+}
+.lightbox.open{display:flex}
+.lightbox img{max-width:92vw;max-height:80vh;border-radius:8px;box-shadow:0 20px 80px rgba(0,0,0,.6)}
+.lb-caption{color:#C9CFC2;font-size:.9rem;margin-top:16px;text-align:center;padding-inline:20px}
+.lb-count{color:#7d8a7c;font-size:.8rem;margin-top:4px}
+.lb-btn{
+  position:absolute;background:rgba(246,244,239,.1);border:1px solid rgba(246,244,239,.25);
+  color:#fff;width:52px;height:52px;border-radius:50%;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;transition:background .25s;
+}
+.lb-btn:hover{background:rgba(246,244,239,.22)}
+.lb-close{top:22px;right:22px}
+.lb-prev{left:18px;top:50%;transform:translateY(-50%)}
+.lb-next{right:18px;top:50%;transform:translateY(-50%)}
+@media(max-width:640px){
+  .lb-prev{left:8px}.lb-next{right:8px}
+  .lb-btn{width:44px;height:44px}
+}
+
+/* ---------- Точки роста / банер УК ---------- */
+.uk-banner{
+  margin-top:44px;border-radius:var(--radius);background:var(--white);border:1px solid var(--line);
+  padding:clamp(28px,4vw,44px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;
+}
+.uk-banner h3{font-size:clamp(1.25rem,2.1vw,1.55rem);margin-bottom:10px}
+.uk-banner p{color:var(--ink-soft);max-width:58ch}
+.uk-banner .btn{flex:none}
+
+/* ---------- Почему сейчас ---------- */
+.why-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px}
+@media(max-width:760px){.why-list{grid-template-columns:1fr}}
+.why-item{display:flex;gap:16px;align-items:flex-start;background:rgba(237,234,224,.06);border:1px solid rgba(237,234,224,.14);border-radius:14px;padding:24px}
+.why-item svg{flex:none;margin-top:3px;color:var(--sand)}
+.why-item b{display:block;margin-bottom:4px;font-size:1.02rem}
+.why-item p{font-size:.92rem;color:#B7C0B0}
+
+/* ---------- Контакты ---------- */
+.contact{text-align:center}
+.contact h2{font-size:clamp(1.8rem,3.8vw,2.8rem);max-width:24ch;margin-inline:auto}
+.contact .lead{margin:0 auto 44px;max-width:52ch}
+.contact-buttons{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-bottom:44px}
+.contact-buttons .btn{min-width:230px}
+.contact-person{font-size:.95rem;color:#A8B3A2}
+.contact-person b{color:#EDEAE0}
+
+/* ---------- Футер ---------- */
+footer{background:#0F211A;color:#8b9a8b;padding-block:36px;font-size:.86rem}
+footer .container{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+footer .fm{display:flex;align-items:center;gap:14px}
+footer .fm img{width:44px;height:44px;border-radius:10px;background:#fff;object-fit:contain;padding:4px}
+footer .fm .name{font-family:'Prata',serif;color:#D9DFD2;font-size:.98rem}
+footer .fm .sub{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase}
+footer a:hover{color:#D9DFD2}
+
+/* ---------- Появление при скролле ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease, transform .7s ease}
+.reveal.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ======================= ШАПКА ======================= -->
+<header id="header">
+  <div class="container">
+    <a href="#" class="wordmark" aria-label="Скандинавская деревня — наверх">
+      <div class="name">Скандинавская деревня</div>
+      <div class="sub">Клуб Вирский</div>
+    </a>
+    <div class="head-actions">
+      <a class="head-phone" href="tel:+375296345384">+375 29 634-53-84</a>
+      <a class="btn btn-primary head-cta" href="#contact">Узнать стоимость</a>
+    </div>
+  </div>
+</header>
+
+<!-- ======================= HERO ======================= -->
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <div class="kicker">Инвестиционное предложение · Гомельская область</div>
+    <h1>Первая в Беларуси база отдыха в&nbsp;скандинавском стиле</h1>
+    <p>Действующий бизнес на берегу чистого лесного озера: огороженная территория 2&nbsp;га, собственный песчаный пляж, лицензированное кафе и готовый номерной фонд. Продаётся вместе с концепцией и управляющей компанией.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#contact">Узнать стоимость</a>
+      <a class="btn btn-ghost" href="#video">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11l9-5.5-9-5.5z"/></svg>
+        Смотреть видео
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>2 га</b><span>огороженной территории у&nbsp;озера</span></div>
+      <div class="stat"><b>5 + 3</b><span>капитальных домов и глэмпинг-шатра</span></div>
+      <div class="stat"><b>365 дней</b><span>работа круглый год</span></div>
+      <div class="stat"><b>≈ 6 км</b><span>до города Жлобина</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ВИДЕО ======================= -->
+<section class="dark" id="video">
+  <div class="container">
+    <div class="overline">01 · Видео</div>
+    <h2 class="reveal">Посмотрите базу своими глазами</h2>
+    <p class="lead reveal">Три минуты — и у вас полное представление о территории, домах, пляже и атмосфере места.</p>
+    <div class="video-wrap reveal">
+      <div class="video-frame" id="videoFrame">
+        <img src="media/web/video-poster.jpg" alt="Панорама озера Вирский — кадр из видео о базе отдыха" id="videoPoster">
+        <button class="play-btn" id="playBtn" aria-label="Воспроизвести видео о базе">
+          <span class="circle">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="#22483A"><path d="M7 4.5v15l13-7.5-13-7.5z"/></svg>
+          </span>
+        </button>
+      </div>
+      <p class="video-caption">Видеосюжет телеканала «Ранак» о базе отдыха «Скандинавская деревня»</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= КОНЦЕПЦИЯ ======================= -->
+<section id="concept">
+  <div class="container">
+    <div class="overline">02 · Концепция</div>
+    <h2 class="reveal">Стильный и душевный эко-отдых</h2>
+    <p class="lead reveal">База спроектирована в классическом скандинавском стиле с соблюдением лучших европейских традиций — и занимает нишу, в которой в регионе нет прямых конкурентов.</p>
+    <div class="cards-3">
+      <div class="card reveal">
+        <div class="icon-badge">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg>
+        </div>
+        <h3>Скандинавская архитектура</h3>
+        <p>Модульные дома с панорамными окнами, натуральные материалы и минимализм — оригинальные архитектурные решения, созданные для наслаждения природой.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon-badge">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-4 4-7 7.5-7 11.5A7 7 0 0 0 12 21a7 7 0 0 0 7-6.5C19 10.5 16 7 12 3z"/></svg>
+        </div>
+        <h3>Природа как актив</h3>
+        <p>Сосновый лес и чистейшее озеро с песчаным берегом в нескольких километрах от города — сочетание уединения и транспортной доступности.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon-badge">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.4 3.4-5.5 6.5-5.5s5.7 2.1 6.5 5.5M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.7c1.6.8 2.7 2.3 3 5.3"/></svg>
+        </div>
+        <h3>Прогрессивная аудитория</h3>
+        <p>Атмосферные мероприятия и целевая аудитория, которая выбирает эстетичный глэмпинг и эко-отдых вместо традиционного формата агроусадеб.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ЛОКАЦИЯ ======================= -->
+<section style="background:var(--paper-2)" id="location">
+  <div class="container">
+    <div class="overline">03 · Локация</div>
+    <h2 class="reveal">Лесное озеро в получасе неспешной прогулки от города</h2>
+    <div class="loc-grid">
+      <div class="loc-text reveal">
+        <p class="lead">База расположена в сосновом лесу на берегу озера Вирский — затопленного карьера 1920-х годов, который питается подземными ключами.</p>
+        <p>Благодаря подземному питанию вода отличается <b>особой чистотой и прозрачностью</b>, а береговая линия покрыта естественным светлым песком — редкое для региона сочетание «морского» пляжа и соснового леса.</p>
+        <p>История индустриального карьера, ставшего чистейшим озером, — готовый сторителлинг для бренда и маркетинга базы.</p>
+        <div class="m5-note">Рядом проходит магистраль М5 Минск—Гомель (I категория, 2×2 полосы) — база доступна для аудитории сразу нескольких крупных городов.</div>
+      </div>
+      <div class="dist-cards reveal">
+        <div class="dist"><div class="city">Жлобин</div><b>6–7 км</b><span>10–15 минут на автомобиле</span></div>
+        <div class="dist"><div class="city">Бобруйск</div><b>≈ 100 км</b><span>около 1 ч 10 мин по М5</span></div>
+        <div class="dist"><div class="city">Гомель</div><b>≈ 108 км</b><span>около 1 ч 20 мин по М5</span></div>
+        <div class="dist"><div class="city">Минск</div><b>221 км</b><span>менее 4 часов по М5</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= АКТИВЫ ======================= -->
+<section id="assets">
+  <div class="container">
+    <div class="overline">04 · Активы</div>
+    <h2 class="reveal">Что входит в предложение</h2>
+    <p class="lead reveal">Покупается не земля со строениями, а полностью разработанная концепция с чётким маркетинговым планом, позиционированием и действующей инфраструктурой.</p>
+
+    <div class="fund reveal">
+      <div>
+        <h3>Номерной фонд</h3>
+        <p>Пять капитальных строений и три глэмпинг-шатра — все дома меблированы и подключены к коммуникациям.</p>
+      </div>
+      <ul>
+        <li>ДубльДом-40 с собственной баней</li>
+        <li>ДубльДом-40 без бани</li>
+        <li>Два дома ДубльДом-25 — для пар и небольших семей</li>
+        <li>Дом с двумя банями и двумя спальнями</li>
+        <li>Три шатра в стиле глэмпинг</li>
+      </ul>
+    </div>
+
+    <div class="infra reveal">
+      <div class="item">
+        <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></div>
+        Электричество<small>подведено к участку</small>
+      </div>
+      <div class="item">
+        <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.5 3.7-6 6.8-6 10a6 6 0 0 0 12 0c0-3.2-2.5-6.3-6-10z"/></svg></div>
+        Скважина<small>собственное водоснабжение</small>
+      </div>
+      <div class="item">
+        <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l4-3v15M12 21V6l4 3v12M4 13h16M4 17h16M20 21V9"/></svg></div>
+        Забор по периметру<small>охрана и парковка</small>
+      </div>
+      <div class="item">
+        <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18c1.5-1.2 3-1.2 4.5 0s3 1.2 4.5 0 3-1.2 4.5 0 3 1.2 4.5 0M2 13.5C4 8 8 5 12 5s8 3 10 8.5"/><path d="M12 5v4"/></svg></div>
+        Песчаный пляж<small>обустроен, свой выход к воде</small>
+      </div>
+      <div class="item">
+        <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15l9-2 9 2-2 5H5l-2-5zM12 13V4M12 4l5 6M12 4 7 10"/></svg></div>
+        Лодки и катамараны<small>разрешение на использование</small>
+      </div>
+      <div class="item">
+        <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></div>
+        Лазертаг<small>оборудование в комплекте</small>
+      </div>
+      <div class="item">
+        <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 9V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h1v4M17 9h2a2 2 0 0 1 2 2v0a2 2 0 0 1-2 2h-2V9zM6 19h8M17 13v2a4 4 0 0 1-4 4h-3"/></svg></div>
+        Летнее кафе<small>со всеми лицензиями</small>
+      </div>
+      <div class="item">
+        <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3zM12 3v17M7 12.5 12 20l5-7.5"/></svg></div>
+        Шатёр и беседки<small>корпоративы, юбилеи, свадьбы</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ГАЛЕРЕЯ ======================= -->
+<section style="background:var(--paper-2)" id="gallery">
+  <div class="container">
+    <div class="overline">05 · Галерея</div>
+    <h2 class="reveal">Территория, дома и озеро</h2>
+    <div class="gallery-grid" id="galleryGrid">
+      <a href="media/gallery-optimized/gallery-01-full.jpg"><img src="media/gallery-optimized/gallery-01.jpg" alt="Входная группа с резной деревянной вывеской «Скандинавская деревня»"></a>
+      <a href="media/gallery-optimized/gallery-02-full.jpg"><img src="media/gallery-optimized/gallery-02.jpg" alt="Мощёная дорожка от входа к гостевому дому среди сосен"></a>
+      <a href="media/gallery-optimized/gallery-03-full.jpg"><img src="media/gallery-optimized/gallery-03.jpg" alt="Ряд модульных домов вдоль каменной дорожки"></a>
+      <a href="media/gallery-optimized/gallery-04-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-04.jpg" alt="Модульный дом с открытой террасой под соснами"></a>
+      <a href="media/gallery-optimized/gallery-05-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-05.jpg" alt="Гостевой дом с панорамными окнами и деревянной верандой"></a>
+      <a href="media/gallery-optimized/gallery-06-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-06.jpg" alt="Модульные дома с верандами в сосновом лесу"></a>
+      <a href="media/gallery-optimized/gallery-07-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-07.jpg" alt="Дорожка вдоль гостевых домов базы"></a>
+      <a href="media/gallery-optimized/gallery-08-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-08.jpg" alt="Остеклённая веранда гостевого дома у каменной дорожки"></a>
+      <a href="media/gallery-optimized/gallery-09-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-09.jpg" alt="Гостевой домик с крыльцом на опушке леса"></a>
+      <a href="media/gallery-optimized/gallery-10-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-10.jpg" alt="Гостевой домик с закрытой верандой в сосновом лесу"></a>
+      <a href="media/gallery-optimized/gallery-11-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-11.jpg" alt="Интерьер дома с панорамным остеклением и выходом на веранду"></a>
+      <a href="media/gallery-optimized/gallery-12-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-12.jpg" alt="Гостиная с отделкой натуральным деревом"></a>
+      <a href="media/gallery-optimized/gallery-13-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-13.jpg" alt="Кухонная зона в гостевом доме"></a>
+      <a href="media/gallery-optimized/gallery-14-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-14.jpg" alt="Спальня с мансардным окном"></a>
+      <a href="media/gallery-optimized/gallery-15-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-15.jpg" alt="Санузел с душевой в гостевом доме"></a>
+      <a href="media/gallery-optimized/gallery-16-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-16.jpg" alt="Парная бани"></a>
+      <a href="media/gallery-optimized/gallery-17-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-17.jpg" alt="Дровяная печь в бане"></a>
+      <a href="media/gallery-optimized/gallery-18-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-18.jpg" alt="Озеро Вирский и песчаный берег с высоты птичьего полёта"></a>
+      <a href="media/gallery-optimized/gallery-19-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-19.jpg" alt="Песчаный пляж и прозрачная вода озера"></a>
+      <a href="media/gallery-optimized/gallery-20-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-20.jpg" alt="Летний день на собственном пляже базы"></a>
+      <a href="media/gallery-optimized/gallery-21-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-21.jpg" alt="Вечер на песчаном берегу озера"></a>
+      <a href="media/gallery-optimized/gallery-22-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-22.jpg" alt="Прогулка на сапборде по озеру"></a>
+      <a href="media/gallery-optimized/gallery-23-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-23.jpg" alt="Закат над озером Вирский"></a>
+      <a href="media/gallery-optimized/gallery-24-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-24.jpg" alt="Зеркальная гладь озера вечером"></a>
+      <a href="media/gallery-optimized/gallery-25-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-25.jpg" alt="Летнее кафе на территории базы"></a>
+      <a href="media/gallery-optimized/gallery-26-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-26.jpg" alt="Зал для мероприятий со столиками"></a>
+      <a href="media/gallery-optimized/gallery-27-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-27.jpg" alt="Благоустроенная территория с цветниками и каменными дорожками"></a>
+      <a href="media/gallery-optimized/gallery-28-full.jpg"><img loading="lazy" src="media/gallery-optimized/gallery-28.jpg" alt="База зимой — работа круглый год"></a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ФИНАНСОВАЯ МОДЕЛЬ ======================= -->
+<section id="economics">
+  <div class="container">
+    <div class="overline">06 · Экономика</div>
+    <h2 class="reveal">Четыре независимых потока выручки</h2>
+    <p class="lead reveal">Диверсификация сглаживает сезонность: база зарабатывает и летом, и зимой, и в будни, и в выходные. Финансовые показатели предоставляются по запросу.</p>
+    <div class="cards-4">
+      <div class="card reveal">
+        <span class="num">01</span>
+        <h3>Аренда домов</h3>
+        <p>Круглогодичная сдача утеплённых домов с банями — базовый стабильный поток B2C, включая высокий зимний сезон.</p>
+      </div>
+      <div class="card reveal">
+        <span class="num">02</span>
+        <h3>События и фестивали</h3>
+        <p>Просторная территория у воды подходит для open-air мероприятий, слётов и спортивных событий с размещением в кемпинге.</p>
+      </div>
+      <div class="card reveal">
+        <span class="num">03</span>
+        <h3>Корпоративный сегмент</h3>
+        <p>Шатёр для мероприятий и лицензированное кафе позволяют принимать корпоративы, юбилеи и свадьбы — самое маржинальное направление.</p>
+      </div>
+      <div class="card reveal">
+        <span class="num">04</span>
+        <h3>Активный отдых</h3>
+        <p>Лазертаг, лодки и катамараны, бани — дополнительный доход и органический трафик из социальных сетей.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ТОЧКИ РОСТА ======================= -->
+<section style="background:var(--paper-2)" id="growth">
+  <div class="container">
+    <div class="overline">07 · Точки роста</div>
+    <h2 class="reveal">Куда масштабировать</h2>
+    <div class="cards-3">
+      <div class="card reveal">
+        <div class="icon-badge">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M6 21V11h5v10M13 21V7h5v14M9 11V8M16 7V4"/></svg>
+        </div>
+        <h3>Резерв площади</h3>
+        <p>Текущая застройка занимает лишь часть участка в 2 га — модульная технология позволяет точечно добавлять дома по мере роста спроса, не останавливая работу базы.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon-badge">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c1.7-1.3 3.3-1.3 5 0s3.3 1.3 5 0 3.3-1.3 5 0 3.3 1.3 5 0M2 17c1.7-1.3 3.3-1.3 5 0s3.3 1.3 5 0 3.3-1.3 5 0 3.3 1.3 5 0M12 7V3M8 5l4-2 4 2"/></svg>
+        </div>
+        <h3>Аренда озера</h3>
+        <p>Есть возможность дополнительной аренды лесного озера: вейк-парк, платная рыбалка, плавучие бани и другие форматы отдыха на воде.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon-badge">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg>
+        </div>
+        <h3>Событийный туризм</h3>
+        <p>Готовая площадка с кафе и шатром для фестивалей, тимбилдингов и свадебных церемоний — направление с растущим спросом и высоким чеком.</p>
+      </div>
+    </div>
+    <div class="uk-banner reveal">
+      <div>
+        <h3>Управляющая компания в комплекте</h3>
+        <p>К проекту привязана управляющая компания, готовая завершить и запустить проект в полном запланированном объёме. Для инвестора это возможность владеть активом, не переезжая и не погружаясь в операционку.</p>
+      </div>
+      <a class="btn btn-primary" href="#contact">Обсудить условия</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ПОЧЕМУ СЕЙЧАС ======================= -->
+<section class="dark" id="why">
+  <div class="container">
+    <div class="overline">08 · Почему это выгодная точка входа</div>
+    <h2 class="reveal">Готовый бизнес вместо стройки с нуля</h2>
+    <div class="why-list">
+      <div class="why-item reveal">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>Уникальная ниша без конкурентов</b><p>Единственная база в скандинавском стиле в регионе — усадьбы вокруг работают в традиционном формате для другой аудитории.</p></div>
+      </div>
+      <div class="why-item reveal">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>Легализованная инфраструктура</b><p>Лицензии на кафе, разрешение на лодки и катамараны, подведённые коммуникации — самые долгие и рискованные этапы уже пройдены.</p></div>
+      </div>
+      <div class="why-item reveal">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>Растущий рынок глэмпинга</b><p>Аудитория массово выбирает эстетичный эко-отдых вместо традиционных форматов — тренд работает на концепцию базы.</p></div>
+      </div>
+      <div class="why-item reveal">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>Пассивная модель владения</b><p>Управляющая компания берёт на себя операционное управление — актив подходит и портфельному инвестору без релокации.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= КОНТАКТЫ ======================= -->
+<section class="dark contact" id="contact" style="background:var(--pine)">
+  <div class="container">
+    <div class="overline" style="justify-content:center">09 · Контакты</div>
+    <h2 class="reveal">Цена и финансовые показатели — по&nbsp;запросу</h2>
+    <p class="lead reveal" style="margin-top:14px">Напишите или позвоните — организуем выездной просмотр объекта, покажем документы и цифры, ответим на вопросы по сделке.</p>
+    <div class="contact-buttons reveal">
+      <a class="btn btn-light" href="https://t.me/nikulenka" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 3.4 2.7 10.8c-1.1.4-1.1 1.6 0 2l4.8 1.5 1.8 5.6c.3.9 1.4 1.1 2 .4l2.6-2.6 5 3.7c.7.5 1.7.1 1.9-.8l3-15.6c.2-1.1-.8-2-1.9-1.6zM8.5 13.9l9.4-6.3c.4-.3.8.3.5.6l-7.7 7.3-.3 3.2-1.9-4.8z"/></svg>
+        Написать в Telegram
+      </a>
+      <a class="btn btn-outline-dark" href="mailto:vitalyn@icloud.com?subject=%D0%A1%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%BD%D0%B0%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F%20%E2%80%94%20%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        Написать на почту
+      </a>
+      <a class="btn btn-outline-dark" href="tel:+375296345384">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+        +375 29 634-53-84
+      </a>
+    </div>
+    <p class="contact-person reveal">Контактное лицо — <b>Виталий</b> · Telegram <b>@nikulenka</b> · vitalyn@icloud.com</p>
+  </div>
+</section>
+
+<!-- ======================= ФУТЕР ======================= -->
+<footer>
+  <div class="container">
+    <div class="fm">
+      <img src="media/web/logo.jpg" alt="Логотип клуба «Вирский»">
+      <div>
+        <div class="name">Скандинавская деревня</div>
+        <div class="sub">Клуб Вирский</div>
+      </div>
+    </div>
+    <div>Гомельская область, Жлобинский район, Вирский</div>
+    <div><a href="tel:+375296345384">+375 29 634-53-84</a> · <a href="mailto:vitalyn@icloud.com">vitalyn@icloud.com</a></div>
+  </div>
+</footer>
+
+<!-- ======================= ЛАЙТБОКС ======================= -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Закрыть">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+  </button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Предыдущее фото">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Следующее фото">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+  </button>
+  <img id="lbImg" src="" alt="">
+  <div class="lb-caption" id="lbCaption"></div>
+  <div class="lb-count" id="lbCount"></div>
+</div>
+
+<!-- TODO: сюда вставить счётчик Яндекс.Метрики или GA4 после создания -->
+
+<script>
+// Шапка: фон при скролле
+const header = document.getElementById('header');
+const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+onScroll();
+window.addEventListener('scroll', onScroll, {passive:true});
+
+// Появление блоков
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } });
+}, {threshold: .12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// Видео: постер -> плеер по клику
+document.getElementById('playBtn').addEventListener('click', () => {
+  const frame = document.getElementById('videoFrame');
+  frame.innerHTML = '<video controls autoplay preload="auto" poster="media/web/video-poster.jpg">' +
+    '<source src="media/web/virski-tour.mp4" type="video/mp4">' +
+    'Ваш браузер не поддерживает видео.</video>';
+});
+
+// Лайтбокс
+const links = Array.from(document.querySelectorAll('#galleryGrid a'));
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCaption = document.getElementById('lbCaption');
+const lbCount = document.getElementById('lbCount');
+let idx = 0;
+
+function show(i) {
+  idx = (i + links.length) % links.length;
+  lbImg.src = links[idx].href;
+  const alt = links[idx].querySelector('img').alt;
+  lbImg.alt = alt;
+  lbCaption.textContent = alt;
+  lbCount.textContent = (idx + 1) + ' / ' + links.length;
+}
+function openLb(i) { show(i); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+function closeLb() { lb.classList.remove('open'); lbImg.src = ''; document.body.style.overflow = ''; }
+
+links.forEach((a, i) => a.addEventListener('click', e => { e.preventDefault(); openLb(i); }));
+document.getElementById('lbClose').addEventListener('click', closeLb);
+document.getElementById('lbPrev').addEventListener('click', () => show(idx - 1));
+document.getElementById('lbNext').addEventListener('click', () => show(idx + 1));
+lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+document.addEventListener('keydown', e => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLb();
+  if (e.key === 'ArrowLeft') show(idx - 1);
+  if (e.key === 'ArrowRight') show(idx + 1);
+});
+// Свайп на мобильных
+let touchX = null;
+lb.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, {passive:true});
+lb.addEventListener('touchend', e => {
+  if (touchX === null) return;
+  const dx = e.changedTouches[0].clientX - touchX;
+  if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1));
+  touchX = null;
+}, {passive:true});
+</script>
+</body>
+</html>
